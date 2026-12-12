@@ -3,7 +3,7 @@ title = "inkling"
 description = "Fish-like inline autosuggestions for bash, written in Rust. The command you most likely mean here appears dim after the cursor, in whatever case you type it, and readline is left alone."
 date = 2026-10-11
 updated = 2026-11-06
-weight = 5
+weight = 16
 [extra]
 kind = "SHELL"
 card_image = "/imgs/project-cards/opt/inkling-5b28d725.webp"

@@ -8,7 +8,9 @@
    (kind, tagline, card_image, repo_url, mirror_url) is optional and the card
    simply omits what is missing. #}
 
-{% block css_extra %}{{ load_data(path="templates/_projects.css", format="plain") | safe }}{% endblock css_extra %}
+{% block css_extra %}{{ load_data(path="templates/_projects.css", format="plain") | safe }}{{ load_data(path="templates/_filter.css", format="plain") | safe }}{% endblock css_extra %}
+{% block head %}{{ ico::find_head() }}{% endblock %}
+{% block filter %}{% include "_filter.html" %}{% endblock %}
 {% block hold %}{% include "_hold.html" %}{% endblock %}
 
 {% block content %}
@@ -23,8 +25,9 @@
 <main id="main">
     <section>
         <div class="wrap">
-            <div class="pcs">
-                {% for project in section.pages %}{{ pc::card(project=project, i=loop.index, h=2, lead=true) }}{% endfor %}
+            {{ ico::findbox(label="Search projects, e.g. Omarchy", random="Random project") }}
+            <div class="pcs" data-findable="Search projects" data-find-param="q">
+                {% for project in section.pages %}{{ pc::card(project=project, i=loop.index, h=2, lead=true, searchable=true) }}{% endfor %}
             </div>
         </div>
     </section>

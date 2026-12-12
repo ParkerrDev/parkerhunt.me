@@ -3,8 +3,9 @@ title = "pacrid"
 description = "A pacman hook for Arch Linux that finds the configuration, caches and data a removed package leaves behind, asks before removing them, and can put them back."
 date = 2026-05-26
 updated = 2026-10-11
-weight = 7
+weight = 17
 [extra]
+hide_on_home = true
 kind = "PACKAGE CLEANUP"
 card_image = "/imgs/project-cards/opt/pacrid-86030bb9.webp"
 accent = "#0d314b"

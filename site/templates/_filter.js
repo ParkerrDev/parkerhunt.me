@@ -61,15 +61,29 @@
     if (picked) { picked.classList.remove("is-picked"); picked = null; }
   }
 
+  // A project link can open a matching set, such as /projects/?q=Omarchy.
+  var param = scope.dataset.findParam;
+  if (param) {
+    input.value = new URLSearchParams(location.search).get(param) || "";
+    if (input.value) run();
+  }
+  function search() {
+    run();
+    if (!param) return;
+    var url = new URL(location.href);
+    if (input.value.trim()) url.searchParams.set(param, input.value.trim());
+    else url.searchParams.delete(param);
+    history.replaceState(history.state, "", url);
+  }
   // Filter what is here at once, then again when the rest of the list lands.
   input.addEventListener("input", function () {
-    run();
+    search();
     if (moreUrl) more().then(function () { if (input.value.trim()) run(); });
   });
   input.addEventListener("focus", function () { more(); });
   // Escape clears, which is what a search box is expected to do.
   input.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { input.value = ""; run(); }
+    if (e.key === "Escape") { input.value = ""; search(); }
   });
 
   /* ---- Random ---------------------------------------------------------- */
@@ -82,7 +96,7 @@
        wrong there: the markup is minified, so an idea's number, name and tag
        run together as "44Old-school modelling agencybusiness". Prefer a single
        titling element, then the first paragraph, then the whole text. */
-    var t = el.querySelector(".t-t, h3, h4") || el.querySelector("p") || el;
+    var t = el.querySelector(".t-t, .pc-title, h3, h4") || el.querySelector("p") || el;
     var s = t.textContent.replace(/\s+/g, " ").trim();
     return s.length > 60 ? s.slice(0, 59) + "…" : s;
   }

@@ -2,9 +2,10 @@
 title = "TempleOS Web"
 description = "The complete, unmodified TempleOS V5.03 booting in a browser tab in about four seconds, running on an x86-64 emulator written in HolyC and compiled to WebAssembly."
 date = 2026-08-09
-updated = 2026-08-09
-weight = 2
+updated = 2026-12-12
+weight = 12
 [extra]
+keywords = "HEMU HolyC-wasm HolyC-fmt Terry Search Davis archive transcriber formatter compiler WebAssembly"
 kind = "EMULATOR"
 brand_manual = true
 card_image = "/imgs/project-cards/opt/templeos-6e884899.webp"
@@ -56,3 +57,11 @@ machine, guest clock included. Draw a God word from the oracle, with entropy fro
 your own typing.
 
 TempleOS is public domain. It was written by Terry A. Davis.
+
+## Related projects
+
+- [HEMU](https://github.com/ParkerrDev/HEMU) emulates the x86-64 computer that boots the operating system.
+- [HolyC-wasm](https://github.com/ParkerrDev/HolyC-wasm) compiles HolyC to WebAssembly for the browser and Node.js.
+- [HolyC-fmt](https://github.com/ParkerrDev/HolyC-fmt) formats HolyC source and preserves embedded sprites.
+- [HolyCraft](@/projects/holycraft.md) is my voxel game. Open **Games** to play it.
+- [The archive transcriber](https://github.com/ParkerrDev/TerryADavis-archive-transcriber) turns recordings into searchable transcripts for Terry Search.

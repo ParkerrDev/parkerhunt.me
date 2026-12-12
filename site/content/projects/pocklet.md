@@ -3,8 +3,9 @@ title = "Pocklet"
 description = "Save an HTML site to your home screen."
 date = 2026-03-01
 updated = 2026-04-04
-weight = 10
+weight = 23
 [extra]
+hide_on_home = true
 kind = "WEB APP"
 brand_image = "/imgs/project-brand/pocklet-mark-804d7084.webp"
 brand_manual = true

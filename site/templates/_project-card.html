@@ -24,10 +24,10 @@
    screen it leaves them to the browser, which starts them at the first
    layout. #}
 {% import "macros.html" as ico %}
-{% macro card(project, i, h=3, sizes="(min-width: 66rem) 24rem, (min-width: 45rem) calc(50vw - 3.25rem), calc(100vw - 4.625rem)", lead=false) %}
+{% macro card(project, i, h=3, sizes="(min-width: 66rem) 24rem, (min-width: 45rem) calc(50vw - 3.25rem), calc(100vw - 4.625rem)", lead=false, searchable=false) %}
 {% set site = project.extra.website_url | default(value="") %}
 {% set host = site | replace(from="https://", to="") | replace(from="http://", to="") | trim_end_matches(pat="/") %}
-<article class="pc">
+<article class="pc"{% if searchable %} data-find="{{ project.title }} {{ project.extra.kind | default(value="") }} {{ project.extra.tagline | default(value="") }} {{ project.description | default(value="") }} {{ project.extra.keywords | default(value="") }}"{% endif %}>
     <div class="pc-body">
         {% if project.extra.kind %}<span class="pc-kind">{{ project.extra.kind }}</span>{% endif %}
 

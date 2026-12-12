@@ -2,16 +2,24 @@
 title = "xscale"
 description = "X11 apps on Hyprland, as sharp as Wayland apps and the same size, on every monitor: a protocol event, an Xwayland patch and a Hyprland patch."
 date = 2026-10-24
-updated = 2026-10-29
-weight = 6
+updated = 2026-12-12
+weight = 8
 [extra]
-kind = "DISPLAY SCALING"
+keywords = "omarchy plugins bar widget hyprland linux"
+kind = "OMARCHY PLUGIN"
 card_image = "/imgs/project-cards/opt/xscale-67e07abc.webp"
 accent = "#324051"
 accent_ink = "#ffffff"
 repo_url = "https://github.com/ParkerrDev/xscale"
 tagline = "Sharp X11 apps on Hyprland, on every monitor."
 +++
+
+## On Omarchy
+
+The [bar plugin](https://github.com/ParkerrDev/xscale#as-an-omarchy-plugin)
+guides you through setup and shows whether the patched Hyprland and Xwayland
+are active. Drag an X11 window between monitors with different scaling
+to see the difference.
 
 ## The problem
 

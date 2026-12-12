@@ -2,10 +2,11 @@
 title = "Vetro"
 description = "Real liquid glass for Omarchy: the bar, the menu, the panels, the notifications, the lock screen and your windows. Your theme stays yours."
 date = 2026-10-24
-updated = 2026-10-28
-weight = 4
+updated = 2026-12-12
+weight = 5
 [extra]
-kind = "LINUX DESKTOP"
+keywords = "omarchy plugins bar widget hyprland linux"
+kind = "OMARCHY PLUGIN"
 brand_manual = true
 card_image = "/imgs/project-cards/opt/vetro-0b2c1376.webp"
 brand_image = "/imgs/project-brand/vetro-mark-bf9e42d2.svg"
@@ -14,6 +15,12 @@ accent_ink = "#ffffff"
 repo_url = "https://github.com/ParkerrDev/vetro"
 tagline = "Liquid glass for Omarchy."
 +++
+
+## On Omarchy
+
+Find [Vetro in the marketplace](https://plugins.omarchy.org/plugin.html?id=io.github.parkerrdev.vetro)
+and open the V button in the bar to finish setup. Adjust frost, tint and motion
+while looking at your own wallpaper through the panels.
 
 ## Overview
 
