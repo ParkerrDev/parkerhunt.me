@@ -16,3 +16,11 @@
 /dad      /  301
 /dad/     /  301
 /dad/*    /  301
+
+# Keep retired project links pointed at the current gallery.
+/projects/dandy          /projects/  301
+/projects/dandy/         /projects/  301
+/projects/longshot       /projects/  301
+/projects/longshot/      /projects/  301
+/projects/rise-fitness   /projects/  301
+/projects/rise-fitness/  /projects/  301
