@@ -91,17 +91,10 @@ favourite_anime = ["Naruto", "Death Note"]
 favourite_films = []
 
 # -------------------------------------------------------------------- now --
-# A /now page in one card, at the top of the site. Two rules: say what is
-# actually happening this month, and change `updated` when you change `doing`.
-# A "now" that is a year old is worse than no now at all.
+# Each current project supplies its own [extra].now line and card artwork.
+# Update this month when changing the list.
 [now]
-updated = "2026-10"
-line = "Building Kite, a tabletop printer for circuit boards."
-doing = [
-  "Leading software and hardware development at Kite",
-  "Talking with electronics teams about their PCB prototyping needs",
-  "Continuing work on AppIt! and my other software projects",
-]
+updated = "2026-12"
 
 # NOT RENDERED ANY MORE. The Coffee orders, Orders, the vice, Settled, Assorted
 # and The house sections were removed from the home page on 2026-08-06. Their

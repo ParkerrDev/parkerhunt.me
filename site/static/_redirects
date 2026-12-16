@@ -24,3 +24,13 @@
 /projects/longshot/      /projects/  301
 /projects/rise-fitness   /projects/  301
 /projects/rise-fitness/  /projects/  301
+
+# The Now section lives on the homepage.
+/now                  /#now                 302
+/now/                 /#now                 302
+
+# Preserve links to the previous project names.
+/projects/kern        /projects/metal-lang/  301
+/projects/kern/       /projects/metal-lang/  301
+/projects/p3-code     /projects/boocode/     301
+/projects/p3-code/    /projects/boocode/     301

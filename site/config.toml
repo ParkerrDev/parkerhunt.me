@@ -1,7 +1,7 @@
 # The URL the site will be built for
 base_url = "https://parkerhunt.me"
 title = "Parker Hunt"
-description = "Andrew Parker Hunt, cofounder of Kite. Building software, hardware, and a tabletop printer for circuit boards."
+description = "Andrew Parker Hunt, cofounder of Kite. Building a desktop circuit board printer, Metal Lang and BooCode."
 author = "Andrew Parker Hunt"
 
 # Compile sass/main.scss (and its partials) to /main.css

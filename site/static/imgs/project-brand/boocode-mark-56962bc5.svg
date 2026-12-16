@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Boo</title>
+  <path fill="#a69afa" d="M9 23C11 11 21 4 33 4C48 4 59 15 59 30V60L41 49Z"/>
+  <path fill="#77c952" d="M29 16C46 14 59 27 59 44V60H50C31 60 18 48 18 30Z"/>
+  <path fill="#b4e95e" d="M15 24C21 12 39 10 48 24C51 29 54 31 59 32C54 40 45 45 35 45C25 45 18 38 18 30Z"/>
+  <path fill="#fa5359" d="M9 23Q10 16 17 11C23 11 26 14 27 16Q21 18 20 26Z"/>
+  <path fill="#111313" d="M9 22C23 20 28 28 24 38Q16 38 12 34Z"/>
+  <path fill="#ffe4b9" d="M10 22C0 27 1 43 14 48C11 40 14 34 22 31Q20 22 10 22Z"/>
+  <circle cx="33" cy="23" r="7" fill="#fff2cd"/>
+  <circle cx="33" cy="23" r="4.9" fill="#131319"/>
+  <circle cx="31.5" cy="21.5" r="1.5" fill="white"/>
+</svg>

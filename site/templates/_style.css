@@ -240,8 +240,8 @@ a { color: inherit; text-decoration: none; }
   font-size: clamp(1rem, 1.8vw, 1.1875rem);
   color: var(--muted); text-wrap: balance;
 }
-.hero-lede a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
-.hero-lede a:hover { text-decoration-color: currentColor; }
+.hero-lede a, .now-t a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.hero-lede a:hover, .now-t a:hover { text-decoration-color: currentColor; }
 
 /* The line of counts under a catalogue hero. THIS HAD NO RULE AT ALL, on any
    page: /movies/, /watching/ and /shelf/ all emit `ul.facts` and all three were
@@ -931,9 +931,10 @@ a.novel-card:hover { border-color: var(--accent); transform: translateY(-1px); b
 }
 .now-k { font-family: var(--mono); font-size: 0.625rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--faint); display: flex; align-items: center; gap: 0.4375rem; }
 .now-t { margin: 0.5rem 0 0; font-size: 1.375rem; font-weight: 400; letter-spacing: -0.022em; line-height: 1.25; text-wrap: balance; }
-.now-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3125rem; }
+.now-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.625rem; }
 .now-list li { font-size: 0.8125rem; color: var(--muted); display: flex; gap: 0.5rem; line-height: 1.4; }
-.now-list li::before { content: ""; width: 0.3125rem; height: 0.3125rem; border-radius: 50%; background: var(--accent); flex-shrink: 0; margin-top: 0.45em; }
+.now-list img { flex: none; object-fit: contain; }
+.now-t a { white-space: nowrap; }
 /* The live dot. Small, slow and stopped for anyone who asked for less motion. */
 .pulse { width: 0.4375rem; height: 0.4375rem; border-radius: 50%; background: #30c05f; box-shadow: 0 0 0 0 rgba(48, 192, 95, 0.55); animation: pulse 2.4s ease-out infinite; }
 @keyframes pulse { 70% { box-shadow: 0 0 0 0.4375rem rgba(48, 192, 95, 0); } 100% { box-shadow: 0 0 0 0 rgba(48, 192, 95, 0); } }

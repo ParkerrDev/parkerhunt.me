@@ -69,7 +69,7 @@
         </div>
 
         <h1>Andrew Parker Hunt</h1>
-        <p class="hero-lede">Cofounder of <a href="https://kiteprinters.com" target="_blank" rel="noopener">Kite</a>, where we’re developing a tabletop printer for circuit boards. I build software and hardware in Clovis, California.</p>
+        <p class="hero-lede">Cofounder of <a href="https://kiteprinters.com" target="_blank" rel="noopener">Kite</a>, where we’re building a desktop 3D printer for multilayer circuit boards. I build software and hardware in Clovis, California.</p>
 
         {# Still a link and not Cal's embed: that ships a script which injects an
            iframe from cal.com, which would hand over every visitor's IP
@@ -92,33 +92,38 @@
 <main id="main">
 
     {# -------------------------------------------------------------- now -- #}
-    {# What is actually happening this month, at the top where it belongs.
-       Edit [now] in site/data/me.toml, and move `updated` when you do, because
-       a "now" that is a year old is worse than no now at all. #}
-    {% if me.now.line %}
+    {# Now and Selected work both follow the gallery order. #}
+    {% set current = [] %}
+    {% set shown = [] %}
+    {% for project in projects.pages %}
+        {% if project.extra.now %}{% set_global current = current | concat(with=project) %}{% endif %}
+        {% if not project.extra.hide_on_home %}{% set_global shown = shown | concat(with=project) %}{% endif %}
+    {% endfor %}
+    {% if current | length > 0 %}
     <section id="now" style="padding-top:0">
         <div class="wrap">
             <div class="now">
                 <div>
                     <div class="now-k"><span class="pulse"></span> Now · {{ me.now.updated ~ "-01" | date(format="%B %Y") }}</div>
-                    <p class="now-t">{{ me.now.line }}</p>
+                    <p class="now-t">I’m working on {% for project in current -%}
+                        {% if not loop.first %}{% if loop.last %} and {% else %}, {% endif %}{% endif -%}
+                        <a href="{{ project.permalink }}">{{ project.title }}</a>
+                    {%- endfor %}.</p>
                 </div>
-                {% if me.now.doing | length > 0 %}
                 <ul class="now-list">
-                    {% for d in me.now.doing %}<li>{{ d }}</li>{% endfor %}
+                    {% for project in current %}
+                    <li>
+                        {% if project.extra.brand_image %}<img src="{{ project.extra.brand_image }}" width="20" height="20" alt="{{ project.title }}">{% endif %}
+                        {{ project.extra.now }}
+                    </li>
+                    {% endfor %}
                 </ul>
-                {% endif %}
             </div>
         </div>
     </section>
     {% endif %}
 
     {# ------------------------------------------------------------- work -- #}
-    {# The same card macro /projects/ uses, so the two pages cannot drift. A
-       project with `hide_on_home = true` in its front matter is on /projects/
-       only. #}
-    {% set shown = [] %}
-    {% for project in projects.pages %}{% if not project.extra.hide_on_home %}{% set_global shown = shown | concat(with=project) %}{% endif %}{% endfor %}
     {% if shown | length > 0 %}
     <section id="work">
         <div class="wrap">

@@ -30,15 +30,19 @@
 .pc:has(.pc-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
 .pc-link:focus-visible { outline: 0; }
 
-.pc-body { padding: 0.625rem 0.5rem 1rem; display: flex; flex-direction: column; min-width: 0; }
+.pc-body { flex-grow: 1; padding: 0.625rem 0.5rem 1rem; display: flex; flex-direction: column; min-width: 0; }
 
 /* --- kind ------------------------------------------------------------------ */
 /* Shown exactly as written in the front matter, which is in capitals already:
    text-transform would turn "iOS" into "IOS". */
 .pc-kind {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem;
   font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.08em;
   color: var(--faint);
 }
+
+.pc-now { display: inline-flex; align-items: center; gap: 0.375rem; letter-spacing: 0.02em; }
+.pc-now::before { content: ""; width: 0.375rem; height: 0.375rem; border-radius: 50%; background: #30c05f; }
 
 /* --- title ----------------------------------------------------------------- */
 .pc-title {
@@ -56,21 +60,21 @@
 .pc-link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
 
 .pc-desc {
-  margin: 0.4375rem 0 0; font-size: 0.9375rem; line-height: 1.45; color: var(--muted);
+  margin: 0.4375rem 0 auto; font-size: 0.9375rem; line-height: 1.45; color: var(--muted);
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
 }
 
 /* Above the stretched link, or it would swallow their clicks. */
 .pc-more {
-  position: relative; z-index: 2; margin: 0.75rem 0 0;
+  position: relative; z-index: 2; margin: 0.75rem 0 0; pointer-events: none;
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem;
   font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.06em; text-transform: uppercase;
 }
 .pc-more:empty { display: none; }
 /* The host is not a link of its own, so it lets clicks fall through to the
    card underneath. */
-.pc-host { color: var(--faint); pointer-events: none; text-transform: none; letter-spacing: 0.02em; }
-.pc-more a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.pc-host { color: var(--faint); text-transform: none; letter-spacing: 0.02em; }
+.pc-more a { pointer-events: auto; color: var(--fg); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .pc-more a:hover { color: var(--link); text-decoration-color: currentColor; }
 
 /* --- the art, in an inset panel -------------------------------------------- */
