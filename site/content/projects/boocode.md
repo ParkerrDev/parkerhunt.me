@@ -9,10 +9,10 @@ kind = "CODING WORKSPACE"
 now = "Teaching agents to reuse verified scripts."
 card_image = "/imgs/project-cards/opt/boocode-89f105e4.webp"
 brand_image = "/imgs/project-brand/boocode-mark-56962bc5.svg"
-website_url = "https://pbraincode.netlify.app/"
+website_url = "https://boocode.netlify.app/"
 website_label = "Visit BooCode"
 tagline = "Run coding agents side by side and reuse their work as Actions."
-keywords = "boo code p3 code p3-code p3code tasto pbraincode pbrain shell actions terminal ai agents omarchy mac iphone"
+keywords = "boo code p3 code p3-code p3code tasto boocode actionshellengine shell actions terminal ai agents omarchy mac iphone"
 +++
 
 ## Why BooCode?
@@ -28,6 +28,6 @@ note. After BooCode verifies both answers, you can review the script and
 save it as an Action. The next time you run it, the script runs locally
 without calling a model.
 
-[Try the word counter](https://pbraincode.netlify.app/#try) with your own
-text, or [explore the workspace](https://pbraincode.netlify.app/#code)
+[Try the word counter](https://boocode.netlify.app/#try) with your own
+text, or [explore the workspace](https://boocode.netlify.app/#code)
 to see how several agents can work side by side.
