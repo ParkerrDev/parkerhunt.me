@@ -3,7 +3,7 @@ title = "Pocklet"
 description = "Save an HTML site to your home screen."
 date = 2026-03-01
 updated = 2026-04-04
-weight = 23
+weight = 24
 [extra]
 hide_on_home = true
 kind = "WEB APP"

@@ -2,7 +2,7 @@
 title = "Plugin Picker"
 description = "Search the Omarchy marketplace, inspect previews and manage installed plugins from a keyboard-driven overlay."
 date = 2026-12-12
-weight = 7
+weight = 8
 [extra]
 kind = "OMARCHY PLUGIN"
 card_image = "/imgs/project-cards/opt/plugin-picker-2ddf15ea.webp"

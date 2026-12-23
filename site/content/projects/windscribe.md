@@ -2,7 +2,7 @@
 title = "Windscribe for NixOS"
 description = "An unofficial repackaging of the Windscribe VPN client for NixOS, with a graphical client and a headless option."
 date = 2026-12-12
-weight = 22
+weight = 23
 [extra]
 kind = "LINUX PACKAGE"
 card_image = "/imgs/project-cards/opt/windscribe-72452f8a.webp"

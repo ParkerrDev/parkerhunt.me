@@ -2,7 +2,7 @@
 title = "OpenAir"
 description = "OpenAir connects the computers, displays, speakers and lights in a room. Try a routine in the browser before pairing any devices."
 date = 2026-12-12
-weight = 4
+weight = 5
 [extra]
 kind = "DESKTOP APP"
 card_image = "/imgs/project-cards/opt/openair-41c35d13.webp"

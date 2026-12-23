@@ -3,7 +3,7 @@ title = "TempleOS Web"
 description = "The complete, unmodified TempleOS V5.03 booting in a browser tab in about four seconds, running on an x86-64 emulator written in HolyC and compiled to WebAssembly."
 date = 2026-08-09
 updated = 2026-12-12
-weight = 12
+weight = 13
 [extra]
 keywords = "HEMU HolyC-wasm HolyC-fmt Terry Search Davis archive transcriber formatter compiler WebAssembly"
 kind = "EMULATOR"

@@ -2,7 +2,7 @@
 title = "Toolbox"
 description = "More than 600 tools in Omarchy’s launcher and file manager. Each tool keeps the input, options and result together."
 date = 2026-12-12
-weight = 6
+weight = 7
 [extra]
 kind = "OMARCHY PLUGIN"
 card_image = "/imgs/project-cards/opt/toolbox-bf7c3a4a.webp"

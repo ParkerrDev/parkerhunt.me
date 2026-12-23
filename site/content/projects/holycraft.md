@@ -2,7 +2,7 @@
 title = "HolyCraft"
 description = "A voxel sandbox written in HolyC. Walk or fly around the world, break blocks and place new ones."
 date = 2026-12-12
-weight = 13
+weight = 14
 [extra]
 kind = "GAME"
 card_image = "/imgs/project-cards/opt/holycraft-fb2e8f71.webp"

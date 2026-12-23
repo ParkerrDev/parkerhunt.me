@@ -3,7 +3,7 @@ title = "Rickvirus"
 description = ""
 date = 2026-03-01
 updated = 2026-04-04
-weight = 27
+weight = 28
 [extra]
 hide_on_home = true
 kind = "WEBSITE"

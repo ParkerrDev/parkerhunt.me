@@ -2,7 +2,7 @@
 title = "declaudify"
 description = "A command line tool for finding automated co-author trailers in a repository and checking how a history rewrite would change its commits."
 date = 2026-12-12
-weight = 21
+weight = 22
 [extra]
 kind = "GIT UTILITY"
 card_image = "/imgs/project-cards/opt/declaudify-6b5d1960.webp"

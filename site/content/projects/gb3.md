@@ -2,7 +2,7 @@
 title = "GB3"
 description = "A website design for George Brown’s Sports Clubs that brings club information, amenities, classes and membership options together."
 date = 2026-12-12
-weight = 24
+weight = 25
 [extra]
 kind = "WEBSITE DESIGN"
 brand_image = "/imgs/project-brand/gb3-mark-4c09b8de.webp"

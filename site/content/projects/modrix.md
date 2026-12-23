@@ -2,7 +2,7 @@
 title = "Modrix"
 description = "A cross-platform mod manager with a desktop app, terminal interface and command line tools for Linux, Windows and macOS."
 date = 2026-12-12
-weight = 14
+weight = 15
 [extra]
 kind = "MOD MANAGER"
 card_image = "/imgs/project-cards/opt/modrix-e181c350.webp"

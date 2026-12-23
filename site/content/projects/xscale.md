@@ -3,7 +3,7 @@ title = "xscale"
 description = "X11 apps on Hyprland, as sharp as Wayland apps and the same size, on every monitor: a protocol event, an Xwayland patch and a Hyprland patch."
 date = 2026-10-24
 updated = 2026-12-12
-weight = 8
+weight = 9
 [extra]
 keywords = "omarchy plugins bar widget hyprland linux"
 kind = "OMARCHY PLUGIN"

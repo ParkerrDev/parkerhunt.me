@@ -2,7 +2,7 @@
 title = "Post to X"
 description = "An Omarchy compose box I added to my fork of Xeet, a command line client for X."
 date = 2026-12-12
-weight = 10
+weight = 11
 [extra]
 kind = "OMARCHY PLUGIN"
 card_image = "/imgs/project-cards/opt/xeet-5e0478e2.webp"

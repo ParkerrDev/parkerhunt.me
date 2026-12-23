@@ -2,7 +2,7 @@
 title = "MemeVault"
 description = "MemeVault keeps a searchable collection of memes on your devices. There are desktop apps, a browser extension and a widget for Omarchy."
 date = 2026-12-12
-weight = 9
+weight = 10
 [extra]
 kind = "DESKTOP & MOBILE"
 card_image = "/imgs/project-cards/opt/memevault-2ff658dc.webp"

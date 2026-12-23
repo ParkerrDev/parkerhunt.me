@@ -2,7 +2,7 @@
 title = "Qwen4 on 8 GB"
 description = "I tested Qwen4-35B-A3B with 8 GB of video memory, 64 GB of system memory and a 131,072-token context."
 date = 2026-12-12
-weight = 11
+weight = 12
 [extra]
 kind = "LOCAL AI"
 card_image = "/imgs/project-cards/opt/qwen4-55879b7e.webp"
