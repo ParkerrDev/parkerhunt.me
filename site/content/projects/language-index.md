@@ -5,8 +5,8 @@ date = 2026-12-23
 weight = 4
 [extra]
 kind = "BENCHMARK"
-card_image = "/imgs/project-cards/opt/language-index-16faf846.webp"
-brand_image = "/imgs/project-brand/language-index-mark-baa3e750.svg"
+card_image = "/imgs/project-cards/opt/language-index-456da91f.webp"
+brand_image = "/imgs/project-brand/language-index-mark-3e4aa567.svg"
 website_url = "https://language-index.parkerhunt.me"
 website_label = "Visit the index"
 repo_url = "https://github.com/ParkerrDev/language-index"
